@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="先生と30秒">
+<meta name="theme-color" content="#FFC93C">
+<title>先生と30秒 ひとことEnglish｜Audio T1–T10</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2B2A33;--sub:#7B766C;--line:#EADFCB;--paper:#FFF8EC;--coral:#FF6B5E;--coralS:#FFE4E0;--yellow:#FFC93C;--yellowS:#FFF1C9;--mint:#2FC3A0;}
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{background:var(--paper);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;font-weight:500;line-height:1.6;}
+  body{padding-bottom:calc(184px + env(safe-area-inset-bottom));}
+  header{background:var(--yellow);padding:20px 18px 20px;}
+  .logo{font-size:11px;font-weight:900;letter-spacing:.3em;}
+  .ttl{background:#fff;border-radius:22px 22px 22px 4px;padding:14px 18px 15px;margin-top:12px;}
+  .ttl small{display:block;font-size:10px;font-weight:900;letter-spacing:.2em;color:var(--coral);}
+  h1{font-size:28px;font-weight:900;line-height:1.25;}
+  h1 span{display:block;font-size:16px;color:var(--coral);}
+  .sub{font-size:12px;font-weight:700;margin-top:10px;}
+  .howto{margin:14px 18px 0;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px;font-size:12.5px;font-weight:700;line-height:1.75;}
+  .howto b{background:var(--coralS);border-radius:4px;padding:0 4px;}
+  section{margin:8px 18px 0;}
+  .topic{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:20px 0 8px;}
+  .topic .no{font-size:10px;letter-spacing:.14em;font-weight:900;color:#fff;background:var(--ink);border-radius:99px;padding:1px 10px;white-space:nowrap;}
+  .topic .en{font-size:16px;font-weight:900;}
+  .topic .jp{font-size:11px;font-weight:700;color:var(--sub);display:block;width:100%;}
+  .tr{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;align-items:center;gap:10px;margin-bottom:6px;cursor:pointer;user-select:none;}
+  .tr .n{min-width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12px;color:#fff;background:var(--ink);flex-shrink:0;}
+  .tr.lr .n{background:var(--coral);}
+  .tr .lab{flex:1;min-width:0;}
+  .tr .lab .k{font-size:14.5px;font-weight:900;}
+  .tr .lab .g{font-size:11px;font-weight:700;color:var(--sub);}
+  .tr .len{font-size:11px;font-weight:700;color:var(--sub);text-align:right;white-space:nowrap;}
+  .tr.playing{background:var(--yellowS);border-color:var(--yellow);}
+  .tr.playing .n::after{content:"▶";font-size:11px;}
+  .tr.playing .n span{display:none;}
+  .tr.missing{opacity:.55;}
+  .player{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1.5px solid var(--line);padding:10px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(43,42,51,.1);}
+  .now{display:flex;align-items:baseline;gap:8px;}
+  .now .nt{font-size:14px;font-weight:900;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .now .tm{font-size:11px;font-weight:700;color:var(--sub);font-variant-numeric:tabular-nums;}
+  .seek{width:100%;margin:6px 0 4px;accent-color:var(--coral);height:22px;}
+  .ctl{display:flex;align-items:center;justify-content:space-between;gap:6px;}
+  .btn{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:900;color:var(--ink);cursor:pointer;font-family:inherit;}
+  .btn.on{background:var(--yellow);border-color:var(--yellow);}
+  .btn.big{width:56px;height:56px;padding:0;border-radius:50%;background:var(--coral);color:#fff;font-size:20px;border:none;display:flex;align-items:center;justify-content:center;}
+  .btn.ico{width:44px;height:44px;padding:0;font-size:16px;display:flex;align-items:center;justify-content:center;}
+  .hint{font-size:10.5px;font-weight:700;color:var(--sub);text-align:center;margin-top:6px;}
+  footer{margin:28px 18px 0;font-size:10.5px;font-weight:700;color:var(--sub);text-align:center;}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">STAGE LINE</div>
+  <div class="ttl"><small>30-SECOND SMALL TALK</small><h1>先生と30秒<span>ひとことEnglish</span></h1></div>
+  <div class="sub">Audio T1–T10｜ぜんぶで約5分</div>
+</header>
+<div class="howto">トラックをタップすると再生します。<b>あなたの番（赤い番号）</b>は、合図の音のあとに声に出してください。つづけて見本が流れます。「ループ」をONにすると同じトラックを繰り返します。教材のQRから開いたときは、下の ▶ を1回押すと始まります。</div>
+
+<section id="list"></section>
+
+<footer>STAGE LINE｜庄子 る美さま専用｜本音声は学習目的にのみご利用ください</footer>
+
+<div class="player">
+  <div class="now"><div class="nt" id="nowT">トラックを選んでください</div><div class="tm" id="nowTm">0:00 / 0:00</div></div>
+  <input type="range" class="seek" id="seek" min="0" max="100" value="0" step="0.1">
+  <div class="ctl">
+    <button class="btn" id="loopBtn">🔁 ループ</button>
+    <button class="btn ico" id="prevBtn">⏮</button>
+    <button class="btn big" id="playBtn">▶</button>
+    <button class="btn ico" id="nextBtn">⏭</button>
+    <button class="btn" id="speedBtn">1.0×</button>
+  </div>
+  <div class="hint">速度：1.0× → 0.8×（ゆっくり）→ 1.2× の順に切り替わります</div>
+</div>
+
+<audio id="au" preload="metadata" playsinline></audio>
+
+<script>
+// 受講者を追加・差し替えるときは、この GROUPS だけを書き換えます。音声ファイルは同じフォルダに t01.mp3 〜 t10.mp3 で置きます。
+const GROUPS = [
+  {no:"SCENE 1", en:"How are you doing?", jp:"あいさつ｜教材 P.3", tracks:[
+    {n:1, kind:"model", k:"聞く", g:"会ったとき・帰るときの会話"},
+    {n:2, kind:"lr",    k:"あなたの番", g:"合図のあとに言う → 見本と比べる"}]},
+  {no:"SCENE 2", en:"It's ___ today.", jp:"天気｜教材 P.3", tracks:[
+    {n:3, kind:"lr",    k:"入れかえ9語", g:"あとについて言う（sunny 〜 freezing）"},
+    {n:4, kind:"model", k:"聞く", g:"寒い日・雪の日の会話"}]},
+  {no:"SCENE 3", en:"How was your weekend?", jp:"週末どうだった？｜教材 P.4", tracks:[
+    {n:5, kind:"model", k:"聞く", g:"週のはじめの会話"},
+    {n:6, kind:"lr",    k:"あなたの番", g:"最後は自分の週末で答えてOK"}]},
+  {no:"SCENE 4", en:"Any plans for the weekend?", jp:"週末の予定は？｜教材 P.4", tracks:[
+    {n:7, kind:"lr",    k:"聞く → あなたの番", g:"前半は聞くだけ、後半は合図のあとに言う"}]},
+  {no:"PRACTICE", en:"練習", jp:"リアクション・聞かれたら・聞き返し｜教材 P.5〜6", tracks:[
+    {n:8,  kind:"lr", k:"リアクション6問", g:"先生のひとことに、ひとことで返す"},
+    {n:9,  kind:"lr", k:"聞かれたら4問", g:"I went to / I ate / I bought / I recommend"},
+    {n:10, kind:"lr", k:"聞き返し Sorry? 2問", g:"速くて聞き取れないときの練習"}]},
+];
+const EST = {1:14,2:25,3:37,4:17,5:11,6:24,7:23,8:45,9:42,10:34}; // 長さ（秒）
+const KEY = "shoji_m1_last";
+
+const pad = n => String(n).padStart(2,"0");
+const fmt = s => { s = Math.max(0, Math.floor(s||0)); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+const tracks = [];
+GROUPS.forEach(gp => gp.tracks.forEach(t => tracks.push({...t, scene:gp.no, title:`T${t.n}｜${gp.no} ${t.k}`, src:`t${pad(t.n)}.mp3`, ms:`T${t.n} · ${gp.no} · ${t.k}`})));
+
+const list = document.getElementById("list");
+let html = "";
+GROUPS.forEach(gp => {
+  html += `<div class="topic"><span class="no">${gp.no}</span><span class="en">${gp.en}</span><span class="jp">${gp.jp}</span></div>`;
+  gp.tracks.forEach(t => {
+    html += `<div class="tr ${t.kind}" data-n="${t.n}"><div class="n"><span>T${t.n}</span></div><div class="lab"><div class="k">${t.k}</div><div class="g">${t.g}</div></div><div class="len">${fmt(EST[t.n])}</div></div>`;
+  });
+});
+list.innerHTML = html;
+
+const au = document.getElementById("au"), playBtn = document.getElementById("playBtn"), nowT = document.getElementById("nowT"), nowTm = document.getElementById("nowTm"), seek = document.getElementById("seek"), loopBtn = document.getElementById("loopBtn"), speedBtn = document.getElementById("speedBtn");
+let cur = null, loop = false, speeds = [1.0, 0.8, 1.2], si = 0;
+
+function load(t, autoplay = true){
+  cur = t;
+  au.src = t.src; au.loop = loop; au.playbackRate = speeds[si];
+  nowT.textContent = t.title;
+  document.querySelectorAll(".tr").forEach(e => e.classList.remove("playing"));
+  const el = document.querySelector(`.tr[data-n="${t.n}"]`); if (el) el.classList.add("playing");
+  try { localStorage.setItem(KEY, String(t.n)); } catch(e) {}
+  if ("mediaSession" in navigator) {
+    try { navigator.mediaSession.metadata = new MediaMetadata({title: t.ms, artist: "STAGE LINE · 先生と30秒", album: "Audio T1–T10"}); } catch(e) {}
+  }
+  if (autoplay) au.play().catch(() => {});
+}
+function idx(){ return cur ? tracks.findIndex(x => x.n === cur.n) : -1; }
+function next(){ const i = idx(); if (i >= 0 && i < tracks.length - 1) load(tracks[i+1]); }
+function prev(){ const i = idx(); if (au.currentTime > 3) { au.currentTime = 0; return; } if (i > 0) load(tracks[i-1]); }
+
+document.querySelectorAll(".tr").forEach(el => el.addEventListener("click", () => {
+  const n = +el.dataset.n, t = tracks.find(x => x.n === n);
+  if (cur && cur.n === n) { au.paused ? au.play().catch(() => {}) : au.pause(); } else load(t);
+}));
+playBtn.addEventListener("click", () => { if (!cur) { load(tracks[0]); return; } au.paused ? au.play().catch(() => {}) : au.pause(); });
+document.getElementById("nextBtn").addEventListener("click", next);
+document.getElementById("prevBtn").addEventListener("click", prev);
+loopBtn.addEventListener("click", () => { loop = !loop; au.loop = loop; loopBtn.classList.toggle("on", loop); });
+speedBtn.addEventListener("click", () => { si = (si+1) % speeds.length; au.playbackRate = speeds[si]; speedBtn.textContent = speeds[si].toFixed(1) + "×"; speedBtn.classList.toggle("on", si !== 0); });
+
+au.addEventListener("play", () => { playBtn.textContent = "❚❚"; if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
+au.addEventListener("pause", () => { playBtn.textContent = "▶"; if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
+au.addEventListener("timeupdate", () => { if (au.duration) seek.value = au.currentTime / au.duration * 100; nowTm.textContent = fmt(au.currentTime) + " / " + fmt(au.duration); });
+au.addEventListener("ended", () => { if (!loop && cur) next(); });
+au.addEventListener("error", () => { if (!cur) return; nowT.textContent = cur.title + "（音声ファイルが見つかりません）"; const el = document.querySelector(`.tr[data-n="${cur.n}"]`); if (el) el.classList.add("missing"); });
+seek.addEventListener("input", () => { if (au.duration) au.currentTime = seek.value / 100 * au.duration; });
+
+if ("mediaSession" in navigator) {
+  const ms = navigator.mediaSession;
+  try { ms.setActionHandler("play", () => au.play()); } catch(e) {}
+  try { ms.setActionHandler("pause", () => au.pause()); } catch(e) {}
+  try { ms.setActionHandler("previoustrack", prev); } catch(e) {}
+  try { ms.setActionHandler("nexttrack", next); } catch(e) {}
+  try { ms.setActionHandler("seekbackward", d => { au.currentTime = Math.max(0, au.currentTime - (d.seekOffset || 5)); }); } catch(e) {}
+  try { ms.setActionHandler("seekforward", d => { au.currentTime = Math.min(au.duration || 0, au.currentTime + (d.seekOffset || 5)); }); } catch(e) {}
+  try { ms.setActionHandler("seekto", d => { if (d.seekTime != null) au.currentTime = d.seekTime; }); } catch(e) {}
+}
+
+// 教材のQRから開いたとき（?t=5 など）は、そのトラックを選んで再生を試みる。
+// 指定がなければ、前回のトラックを復元する（自動再生はしない）。
+(function(){
+  let n = 0;
+  try { n = +(new URLSearchParams(location.search).get("t") || 0); } catch(e) {}
+  const q = tracks.find(x => x.n === n);
+  if (q) {
+    load(q, true);
+    const el = document.querySelector(`.tr[data-n="${q.n}"]`);
+    if (el && el.scrollIntoView) el.scrollIntoView({block:"center"});
+    return;
+  }
+  try { const l = +localStorage.getItem(KEY); if (l > 0) { const t = tracks.find(x => x.n === l); if (t) load(t, false); } } catch(e) {}
+})();
+</script>
+</body>
+</html>
